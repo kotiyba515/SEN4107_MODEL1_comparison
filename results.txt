@@ -1,0 +1,24 @@
+SEN4107 - Traffic Sign Classification (GTSRB) - Results
+------------------------------------------------------
+
+Dataset:
+- German Traffic Sign Recognition Benchmark (GTSRB)
+- Train size: 26640
+- Test size: 12630
+- Input preprocessing: Resize to 32x32, Normalize
+
+Model 1 - Baseline CNN
+Final Train Accuracy: 0.9452
+Final Test Accuracy:  0.8110
+
+Model 2 - Improved CNN (Deeper CNN + BatchNorm + Dropout)
+Final Train Accuracy: 0.9954
+Final Test Accuracy:  0.9435
+
+Comparison:
+- Model 2 improved test accuracy by +0.1325 (13.25%)
+- Batch Normalization improved training stability
+- Dropout reduced overfitting and improved generalization
+
+Conclusion:
+Model 2 significantly outperforms Model 1 on the traffic sign classification task.

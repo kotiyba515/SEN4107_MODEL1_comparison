@@ -205,3 +205,9 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+venv/
+data/
+data_gtsrb/
+__pycache__/
+*.pt
+*.pth
